@@ -1,4 +1,4 @@
-```
+```javascript
 Vue.use(Vuetify, {
   theme: {
     primary: '#34495e',
